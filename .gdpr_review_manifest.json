@@ -1,0 +1,25 @@
+{
+  "base_commit": "4a3feba04157077c0c267a1438d15d171aa7a6d3",
+  "base_commit_sha": "932ce6cee490d01c376e0ab66944ab0f981bf5e5",
+  "branch": "code-review/932ce6ce-e577b785ea44",
+  "buggy_files": [
+    "templates/zerver/api/incoming-webhooks-walkthrough.md",
+    "templates/zerver/development/dev_tools.html",
+    "templates/zerver/help/gdpr-compliance.md",
+    "zerver/openapi/zulip.yaml"
+  ],
+  "case_id": "e577b785ea44",
+  "code_base_b": "zulip/zulip",
+  "schema_version": 2,
+  "target_files": [
+    "templates/zerver/api/incoming-webhooks-walkthrough.md",
+    "templates/zerver/development/dev_tools.html",
+    "templates/zerver/help/gdpr-compliance.md",
+    "zerver/openapi/zulip.yaml",
+    "corporate/tests/stripe_fixtures/downgrade_small_realms_behind_on_payments_as_needed--InvoiceItem.create.6.json",
+    "static/images/help/mobile-pm-tab-icon.svg",
+    "static/js/billing/billing.js",
+    "templates/zerver/help/restrict-profile-picture-changes.md",
+    "zerver/webhooks/bitbucket2/fixtures/issue_updated.json"
+  ]
+}
